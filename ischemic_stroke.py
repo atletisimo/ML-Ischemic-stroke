@@ -369,7 +369,7 @@ results_df = pd.DataFrame(results)
 print("\nMODEL COMPARISON:")
 print(results_df.round(3).to_string(index=False))
 
-# Метрика	Што покажува
+
 # Accuracy	Колкав дел од сите пациенти се правилно класифицирани
 # Precision	Колкав дел од предвидените Long Stay пациенти навистина останале над 7 дена
 # Recall	Колкав дел од сите пациенти со престој над 7 дена моделот ги открил
